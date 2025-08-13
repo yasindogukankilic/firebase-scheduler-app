@@ -1,0 +1,35 @@
+{
+  "{{CUSTOMER_NAME}}": "campaign.target.customer.name",
+
+  "{{ORG_LOGO}}": "org.profilePhoto",
+  "{{ORG_NAME}}": "org.name",
+  "{{ORG_ADDRESS}}": "org.address",
+  "{{ORG_WEBSITE}}": "org.website",
+
+  "{{ORG_FB}}": "org.socials.facebook",
+  "{{ORG_IG}}": "org.socials.instagram",
+  "{{ORG_YOUTUBE}}": "org.socials.youtube",
+
+  "{{SERVICES_PAGE_LINK}}": "campaign.links.servicesPage",
+  "{{GOOGLE_REVIEW_LINK}}": "campaign.links.googleReview",
+  "{{UNSUBSCRIBE_URL}}": "campaign.links.unsubscribeUrl",
+
+  "{SERVICE_IMAGE_1}": "campaign.assets.serviceImages[0]",
+  "{SERVICE_IMAGE_2}": "campaign.assets.serviceImages[1]",
+  "{SERVICE_IMAGE_3}": "campaign.assets.serviceImages[2]",
+
+  "{FB_SVG_WHITE}": "static.icons.fb.white",
+  "{IG_SVG_WHITE}": "static.icons.ig.white",
+  "{YT_SVG_WHITE}": "static.icons.yt.white",
+
+  "{FB_SVG_COLOR}": "static.icons.fb.color",
+  "{IG_SVG_COLOR}": "static.icons.ig.color",
+  "{YT_SVG_COLOR}": "static.icons.yt.color",
+
+  "{TW_SVG_BLACK}": "static.icons.twitter.black",
+  "{FB_SVG_PURPLE}": "static.icons.fb.purple",
+  "{IG_SVG_PURPLE}": "static.icons.ig.purple",
+
+  "{{INSTRUCTOR_NAME}}": "campaign.instructor.name",
+  "{{INSTRUCTOR_TITLE}}": "campaign.instructor.title"
+}

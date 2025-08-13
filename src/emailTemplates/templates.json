@@ -1,0 +1,10 @@
+[
+  { "id":"concert",  "name":"Konser",         "file":"concert.html",   "category":"🎵", "description":"Konser bülteni" },
+  { "id":"art",      "name":"Sanat Sergisi",  "file":"art.html",       "category":"🎨", "description":"Galeri duyurusu"},
+  { "id":"ceramic",  "name":"Seramik",        "file":"ceramic.html",   "category":"🫖", "description":"Atölye"        },
+  { "id":"sport",    "name":"Spor Sezonu",    "file":"sport.html",     "category":"⚽", "description":"Spor sezonu"   },
+  { "id":"traveler", "name":"Traveler Notes", "file":"traveler.html",  "category":"✈️", "description":"Ürün maili"    },
+  { "id":"workshop", "name":"Workshop",       "file":"workshop.html",  "category":"📚", "description":"Eğitim"        },
+  { "id":"food",     "name":"Yemek Festivali","file":"food-festival.html","category":"🍽️","description":"Food fest" },
+  { "id":"yoga",     "name":"Yoga",           "file":"yoga-event.html","category":"🧘‍♀️","description":"Yoga etkinliği"}
+]
